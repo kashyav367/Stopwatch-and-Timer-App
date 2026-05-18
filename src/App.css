@@ -227,6 +227,47 @@ background:#fb7185;
 }
 
 
+.extra-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+margin-bottom:40px;
+}
+
+
+.extra-buttons button{
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:25px;
+
+background:#38415d;
+
+color:white;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+}
+
+
+.extra-buttons button:hover{
+
+transform:scale(1.08);
+
+background:#516eff;
+}
+
 
 /* Mobile responsive */
 
